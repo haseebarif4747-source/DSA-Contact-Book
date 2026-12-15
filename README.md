@@ -1,43 +1,34 @@
-# Contact Book Management System in C++
+# Contact Book Management System — C++
 
-A console-based Contact Book Management System developed in C++ as a Data Structures and Algorithms (DSA) project. The application uses a custom **Singly Linked List** to manage contacts and maintain them in alphabetical order.
+A console-based contact management application developed as a **Data Structures and Algorithms (DSA)** project. It uses a custom singly linked list to store contacts and keep them in alphabetical order.
 
 ## Features
 
-- **Add Contacts:** Store a contact's name, phone number, and email address.
-- **Alphabetical Sorting:** Automatically insert contacts in alphabetical order by name.
-- **Search Contacts:** Find a contact by name using case-insensitive comparison.
-- **Edit Contacts:** Update an existing contact's details.
-- **Delete Contacts:** Remove a contact from the list.
-- **Save Contacts:** Store contact information in `contacts.txt`.
-- **Load Contacts:** Load previously saved contacts when the application starts or when requested.
-- **CSV Export:** Export contacts to `contacts.csv` for spreadsheet applications.
-- **Input Validation:** Prevent empty names and duplicate names when adding contacts.
-- **Dynamic Memory Management:** Allocate and release linked-list nodes using `new` and `delete`.
+- Add contacts with a name, phone number, and email address.
+- Insert contacts in alphabetical order.
+- Search by name using case-insensitive comparison.
+- Edit and delete existing contacts.
+- Save and load contact records using a text file.
+- Export contacts to CSV.
+- Validate input and prevent empty or duplicate names.
+- Manage linked-list nodes using dynamic memory allocation.
 
 ## Data Structure
 
-### Singly Linked List
+### Custom Singly Linked List
 
-The project implements a custom singly linked list without using arrays or built-in linked-list containers.
+The application implements its own singly linked list rather than relying on a built-in linked-list container.
 
-Each node contains:
-- `name` — Contact's name
-- `phone` — Contact's phone number
-- `email` — Contact's email address
-- `next` — Pointer to the next contact
+Each node stores:
 
-The list maintains contacts in alphabetical order using a custom case-insensitive string comparison function.
+| Field | Purpose |
+|---|---|
+| `name` | Contact name |
+| `phone` | Phone number |
+| `email` | Email address |
+| `next` | Pointer to the next node |
 
-## Technologies Used
-
-- C++
-- Data Structures and Algorithms (DSA)
-- Singly Linked List
-- Pointers and Dynamic Memory Allocation
-- Object-Oriented Programming
-- File Handling (`ifstream` and `ofstream`)
-- CSV Export
+Contacts are inserted in alphabetical order using a custom case-insensitive comparison function.
 
 ## Application Menu
 
@@ -51,20 +42,26 @@ The list maintains contacts in alphabetical order using a custom case-insensitiv
 8. Export CSV
 0. Exit
 
-## Getting Started
+## Concepts Demonstrated
 
-### Prerequisites
+- Singly linked lists and node traversal
+- Pointers and dynamic memory allocation
+- Sorted insertion and searching
+- Editing and deleting nodes
+- File handling with `ifstream` and `ofstream`
+- Input validation
+- CSV export
 
-- A C++ compiler, such as GCC or MinGW
-- A C++ IDE or code editor, such as Visual Studio Code
+## Requirements
 
-### Installation and Execution
+- C++ compiler (GCC / MinGW)
+- Visual Studio Code or another C++ editor/IDE
+
+## Build and Run
 
 1. Clone or download this repository.
-2. Open the C++ source file in your preferred IDE.
-3. Compile the program using a C++ compiler.
-
-Example using GCC:
+2. Open the C++ source file in your editor.
+3. Compile it with GCC. Replace the filename below with the actual source filename if needed.
 
 ```bash
 g++ ContactBook.cpp -o ContactBook
@@ -72,28 +69,31 @@ g++ ContactBook.cpp -o ContactBook
 
 Run on Windows:
 
-```bash
-ContactBook.exe
+```powershell
+.\ContactBook.exe
 ```
 
-**Note:** Replace `ContactBook.cpp` with the actual filename of the source file if it is different.
+Run on Linux:
 
-## File Storage
+```bash
+./ContactBook
+```
 
-- `contacts.txt` stores contact information for saving and loading.
-- `contacts.csv` stores exported contact data in CSV format.
+## Data Files
 
-These files are created in the program's working directory when the corresponding operations are performed.
+- `contacts.txt` — saved contact records.
+- `contacts.csv` — exported contact data.
 
-## Learning Objectives
+These files are created in the program's working directory when the relevant operations are used.
 
-This project demonstrates the practical use of linked lists, pointer manipulation, dynamic memory management, searching, sorted insertion, deletion, and file handling in C++.
+## Complexity Notes
+
+The linked-list approach makes insertion and deletion dependent on finding the relevant position. Searching and traversal are linear in the number of contacts. Sorted insertion also requires traversal to find the correct position.
 
 ## Author
 
-**MUHAMMAD HASEEB ARIF**
+**Haseeb Arif**  
+BS Information Technology — University of Mianwali
 
-**Project:** Contact Book Management System  
-**Language:** C++  
-**Category:** University DSA Project
-**Institute:** University of Mianwali
+**Project type:** University DSA coursework  
+**Language:** C++
